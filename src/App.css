@@ -1,0 +1,30 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  max-height: 100vh;
+  max-width: 100%;
+  margin: 0 auto;
+  background: #f9fafb;
+  overflow: hidden;
+}
+
+@media (min-width: 768px) {
+  .app {
+    max-width: 1200px;
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.1);
+  }
+}
